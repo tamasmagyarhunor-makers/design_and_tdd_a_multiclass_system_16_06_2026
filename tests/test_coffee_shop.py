@@ -21,4 +21,4 @@ def test_coffee_shop_can_serve_customer():
     coffee_shop = CoffeeShop()
     coffee_shop.add_barista(barista)
 
-    assert coffee_shop.serve_customer("Americano") == "Here-s your Americano!"
+    assert coffee_shop.serve_customer("Americano") == "Here-s your amazing Americano!"
